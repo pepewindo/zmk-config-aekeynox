@@ -47,7 +47,7 @@ include:
   #   shield: quacken_zero
   #   artifact-name: quacken_zero
   #   snippet: studio-rpc-usb-uart
-    cmake-args: &cmake-args -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_POINTING=y
+  #   cmake-args: &cmake-args -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_POINTING=y
 
   #   # Totem + XIAO BLE
   # - board: xiao_ble//zmk
@@ -121,7 +121,8 @@ include:
   - board: quacken_flex/rp2040
     artifact-name: quacken_flex
     snippet: studio-rpc-usb-uart
-    cmake-args: *cmake-args
+    # cmake-args: *cmake-args
+    cmake-args: &cmake-args -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_POINTING=y
 
   #   # Ferris (STM32F072)
   #   # Note: not enough memory for ZMK Studio
