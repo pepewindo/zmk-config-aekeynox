@@ -37,6 +37,18 @@
  */
 
 / {
+    combos {
+        compatible = "zmk,combos";
+        combo_ent {
+            timeout-ms = <50>;
+            key-positions = <8 9>;
+            bindings = <&kp ENTER>;
+            require-prior-idle-ms = <250>;
+        };
+    };
+};
+
+/ {
   keymap {
     compatible = "zmk,keymap";
 
@@ -57,9 +69,9 @@
     num_lock_layer: num_lock_layer {
       display-name = "NumLock";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
-        &trans  ,  &kp ESC  &kp HOME &kp UP   &kp END   &kp PG_UP   ,   &to BASE_LAYER S_N7  S_N8  S_N9  S_FSLH  ,  &trans ,
-        &trans  ,  S_EQUAL  &kp LEFT &kp DOWN &kp RIGHT &kp PG_DN   ,   S_MINUS        S_N4  S_N5  S_N6  S_N0    ,  &trans ,
-        &trans  ,  S_MONEY  S_COLON  S_STAR   S_PLUS    S_PRCNT     ,   S_COMMA        S_N1  S_N2  S_N3  S_DOT   ,  &trans ,
+        &trans  ,  &kp ESC  &kp HOME &kp UP   &kp END   &kp PG_UP   ,   S_MINUS  S_N7  S_N8  S_N9  S_FSLH  ,  &to BASE_LAYER ,
+        &trans  ,  S_EQUAL  &kp LEFT &kp DOWN &kp RIGHT &kp PG_DN   ,   S_PLUS   S_N4  S_N5  S_N6  S_N0    ,  &trans ,
+        &trans  ,  S_MONEY  S_COLON  S_STAR   S_PLUS    S_PRCNT     ,   S_COMMA  S_N1  S_N2  S_N3  S_DOT   ,  &trans ,
                  &trans , &sc NAV_NUM_LAYER BACKSPACE , &kp (TAB)   ,   &trans , &lt NAV_NUM_LAYER LS(SPACE) , &EZ_SL(SYMBOLS_LAYER)
       )>;
     };
@@ -69,10 +81,10 @@
     symbols_layer: symbols_layer {
       display-name = "Symbols";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
-        &trans  ,  S_CARET S_LT    S_GT    S_DLLR  S_PRCNT   ,   S_AT    S_AMPS  S_STAR  S_SQT   S_GRAVE  ,  &trans ,
-        &trans  ,  S_LBRC  S_LPAR  S_RPAR  S_RBRC  S_EQUAL   ,   S_BSLH  S_PLUS  S_MINUS S_FSLH  S_DQT    ,  &trans ,
-        &trans  ,  S_TILDE S_LBKT  S_RBKT  S_UNDER S_HASH    ,   S_PIPE  S_EXCL  S_SEMI  S_COLON S_QMARK  ,  &trans ,
-                     SYM_NUM_LAYER , &kp SPACE , &kp ENTER   ,   &trans ,  &trans ,  &trans
+        &trans  ,  S_CARET S_LT    S_GT    S_DLLR  S_PRCNT   ,   S_AT    S_AMPS  S_STAR  S_SQT   S_GRAVE  ,  &kp K_CALC ,
+        &trans  ,  S_LBRC  S_LPAR  S_RPAR  S_RBRC  S_EQUAL   ,   S_BSLH  S_PLUS  S_MINUS S_FSLH  S_DQT    ,  &kp RS(DEL),
+        &trans  ,  S_TILDE S_LBKT  S_RBKT  S_UNDER S_HASH    ,   S_PIPE  S_EXCL  S_SEMI  S_COLON S_QMARK  ,  &trans     ,
+                       SYM_NUM_LAYER , &kp ESC , &kp SPACE   ,   &trans ,  &kp ENTER ,  &trans
       )>;
     };
 
@@ -95,10 +107,10 @@
     nav_num_layer: nav_num_layer {
       display-name = "NavNum";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
-        &trans  ,  &kp ESC  &kp HOME &kp UP   &kp END   &kp PG_UP   ,   &to NUM_LOCK_LAYER S_N7  S_N8  S_N9  S_FSLH  ,  &trans ,
-        &trans  ,  &kp TAB  &kp LEFT &kp DOWN &kp RIGHT &kp PG_DN   ,   S_MINUS            S_N4  S_N5  S_N6  S_N0    ,  &trans ,
-        &trans  ,  X_UNDO   X_CUT    X_COPY   X_PASTE   X_REDO      ,   S_DOT              S_N1  S_N2  S_N3  S_COMMA ,  &trans ,
-           NAV_LTHUMB_TUCK , &sc FN_MEDIA_LAYER DEL , &kp LS(TAB)   ,   &kp DEL , &lt FN_MEDIA_LAYER LS(SPACE) , NAV_RTHUMB_TUCK
+        &to BASE_LAYER  ,  &kp CAPS   &kp HOME  &kp UP   &kp END   &kp PG_UP   ,   S_MINUS  S_N7  S_N8  S_N9  S_FSLH  ,  &to NUM_LOCK_LAYER ,
+        &trans          ,  &kp TAB    &kp LEFT  &kp DOWN &kp RIGHT &kp PG_DN   ,   S_PLUS   S_N4  S_N5  S_N6  S_N0    ,  &trans ,
+        &trans          ,  &kp K_NEXT &kp PSCRN &kp ESC  &kp INS   &kp K_PREV  ,   S_DOT    S_N1  S_N2  S_N3  S_COMMA ,  &trans ,
+           NAV_LTHUMB_TUCK , &sc FN_MEDIA_LAYER DEL , &kp LS(TAB)      ,   &kp DEL , &lt FN_MEDIA_LAYER LS(SPACE) , NAV_RTHUMB_TUCK
       )>;
     };
 

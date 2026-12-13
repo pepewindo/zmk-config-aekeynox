@@ -2,7 +2,7 @@
 #ifndef USE_ALPHA_ON_OUTER_KEYS
   #define LTOP  TAB
   #define LHOME ESCAPE
-  #define RTOP  BACKSPACE
+  #define RTOP  LC(BACKSPACE)
   #define RHOME ENTER
 
 // QWERTY-intl users might want to customize this section to better match their main language.
