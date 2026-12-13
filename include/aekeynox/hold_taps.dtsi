@@ -148,7 +148,7 @@
   #define LTHUMB_TUCK   &MHSC FN_MEDIA_LAYER REACH_TAP
   #define LTHUMB_HOME   &shift_caps
   #define LTHUMB_REACH  LTHUMB_HRM
-  #define RTHUMB_REACH  RTHUMB_HRM
+  #define RTHUMB_REACH  &MHLT NUM_ROW_LAYER SPACE
   #define RTHUMB_HOME   &sym_shift_altgr
   #define RTHUMB_TUCK   &MHSC HRM_LAYER ENTER
 #elif defined HT_TWO_THUMB_KEYS || defined HT_CALLUM_MODS_2TK
