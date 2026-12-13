@@ -25,6 +25,7 @@
   #undef  HT_NONE
   #undef  HT_THUMB_TAPS
   #undef  HT_HOME_ROW_MODS
+  #undef  HT_PEPEW_THUMB_KEYS
   #undef  HT_TWO_THUMB_KEYS
   #ifndef HT_ARSENIK
   #define HT_ARSENIK
@@ -41,14 +42,15 @@
   #undef HT_NONE
   #undef HT_THUMB_TAPS
   #undef HT_HOME_ROW_MODS
+  #undef HT_PEPEW_THUMB_KEYS
   #define HT_TWO_THUMB_KEYS
 #elif !defined HT_NONE && !defined HT_THUMB_TAPS && !defined HT_HOME_ROW_MODS && !defined HT_TWO_THUMB_KEYS && !defined HT_ARSENIK
   #define HT_HOME_ROW_MODS
-#elif defined HT_NONE + defined HT_THUMB_TAPS + defined HT_HOME_ROW_MODS + defined HT_TWO_THUMB_KEYS + defined HT_ARSENIK > 1
+#elif defined HT_NONE + defined HT_THUMB_TAPS + defined HT_HOME_ROW_MODS + defined HT_PEPEW_THUMB_KEYS + defined HT_TWO_THUMB_KEYS + defined HT_ARSENIK > 1
   #error "Please select only up to one hold-tap configuration at a time"
 #endif
 
-#if (defined HT_HOME_ROW_MODS || defined HT_TWO_THUMB_KEYS || defined HT_ARSENIK) && !defined CALLUM_NAVIGATION
+#if (defined HT_HOME_ROW_MODS || defined HT_PEPEW_THUMB_KEYS || defined HT_TWO_THUMB_KEYS || defined HT_ARSENIK) && !defined CALLUM_NAVIGATION
   #define ENABLE_HOME_ROW_MODS
 #endif
 
