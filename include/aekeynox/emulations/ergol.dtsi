@@ -21,7 +21,7 @@
  * Base Layer (host-specific)
 ******************************************************************************/
 
-#if defined KB_LAYOUT_AZERTY || defined KB_LAYOUT_AZERTY_BE 
+#if defined KB_LAYOUT_AZERTY || defined KB_LAYOUT_AZERTY_BE
 
   &base_layer {
     display-name = "Base";
@@ -66,7 +66,7 @@
         &trans  ,  C_ACIR  C_CCDL  C_OE    C_OCIR  &trans   ,   &trans  C_MICRO S_UNDER K_DIA   C_UCIR  ,  &trans ,
         &trans  ,  C_AGRV  C_EACU  C_EGRV  C_ECIR  C_NTLD   ,   S_LPAR  S_RPAR  C_ICIR  C_IDIA  C_UGRV  ,  &trans ,
         K_ODKS  ,  C_AE    C_SZ    S_MINUS C_NDASH C_MDASH  ,   C_ELLIP C_MDOT  &trans  C_BLLT  &trans  ,  K_ODKS ,
-                                SK_ODKS , C_APOS , &trans   ,   &trans , C_APOS , &trans
+                                SK_ODKS ,  &trans ,C_APOS   ,   C_APOS, &trans, &trans
       )>;
     };
 
