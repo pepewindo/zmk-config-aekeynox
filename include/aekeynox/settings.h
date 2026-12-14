@@ -193,4 +193,4 @@
 // activated by holding the tucked left thumb
 // (mirroring what used to be on right hand), right hand dealing with Fn/Media
 // and a Mouse Emulation layer activated by holding the tucked right thumb
-#define PEPEW_TUCK_THUMBS
+// #define PEPEW_TUCK_THUMBS
