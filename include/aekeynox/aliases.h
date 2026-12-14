@@ -23,6 +23,13 @@
 #define X_MSC_D &msc SCRL_DOWN
 #define X_MSC_U &msc SCRL_UP
 #define X_MSC_R &msc SCRL_RIGHT
+#define X_MMV_L &mmv MOVE_LEFT
+#define X_MMV_D &mmv MOVE_DOWN
+#define X_MMV_U &mmv MOVE_UP
+#define X_MMV_R &mmv MOVE_RIGHT
+#define X_MKP_L &mkp LCLK
+#define X_MKP_R &mkp RCLK
+#define X_MKP_M &mkp MCLK
 
 
 /**

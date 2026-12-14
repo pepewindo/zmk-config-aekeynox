@@ -40,7 +40,7 @@
     combos {
         compatible = "zmk,combos";
         combo_ent {
-            timeout-ms = <50>;
+            timeout-ms = <20>;
             key-positions = <8 9>;
             bindings = <&kp ENTER>;
             require-prior-idle-ms = <250>;
@@ -197,4 +197,9 @@
   #elif defined KB_EXTRA_LAYERS_NORDIC
     #include "extra_layers/nordic.dtsi"    // default for DK, NO, SE
   #endif
+#endif
+
+
+#ifdef PEPEW_TUCK_THUMBS
+  #include "extra_layers/pepew.dtsi"
 #endif

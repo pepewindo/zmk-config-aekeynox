@@ -90,7 +90,7 @@
 // Useless on QWERTY/English keymaps or non-Windows hosts, recommended otherwise.
 // XXX This assumes NumLock is ON. It will not work otherwise.
 
-// #define ENABLE_CP1252_ALT_CODES
+#define ENABLE_CP1252_ALT_CODES
 
 // [Experimental]
 // Uncomment the following line for an improved dead key support.
@@ -186,3 +186,11 @@
 // supported.
 
 // #define ENABLE_HUMMINGBIRD_MODE
+
+
+// [Experimental]
+// Uncomment the following line to enable a mirror layer on left hand
+// activated by holding the tucked left thumb
+// (mirroring what used to be on right hand), right hand dealing with Fn/Media
+// and a Mouse Emulation layer activated by holding the tucked right thumb
+#define PEPEW_TUCK_THUMBS

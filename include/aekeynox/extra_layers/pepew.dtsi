@@ -1,0 +1,34 @@
+#define MIRROR_FN_MEDIA_LAYER  (EXTRA_LAYERS_START_INDEX + 2)
+#define MOUSE_LAYER            (EXTRA_LAYERS_START_INDEX + 3)
+
+
+/******************************************************************************
+ * Mirror/Fn and Mouse emulation Layers
+******************************************************************************/
+
+/ {
+  keymap {
+    compatible = "zmk,keymap";
+
+    mirror_fn_media {
+      display-name = "mirror_fn_media";
+      bindings = <SELENIUM_KEYMAP_BINDINGS(
+        &trans  ,  &kp Y  &apos  &kp D  &kp SEMI &kp J ,   &none    &kp F7   &kp F8  &kp F9  &kp F10 , &trans ,
+        &trans  ,  &kp Y  &kp I  &kp T  &kp R    &kp L ,   &none    &kp F4   &kp F5  &kp F6  &kp F11 , &trans ,
+        K_ODKS  ,  &kp K  &comma &kp G  &kp H    &dot  ,   &none    &kp F1   &kp F2  &kp F2  &kp F12 , &trans ,
+                           &trans ,  &trans , &trans   ,   &trans , &trans , &trans
+      )>;
+    };
+
+    mouse_emulation {
+      display-name = "mouse";
+      bindings = <SELENIUM_KEYMAP_BINDINGS(
+        &trans  ,  &none &none   X_MSC_U &none   &none    ,   &none   X_MKP_L  X_MMV_U  X_MKP_R  &none , &trans ,
+        &trans  ,  &none X_MSC_L &none   X_MSC_R &none    ,   &none   X_MMV_L  X_MMV_D  X_MMV_R  &none , &trans ,
+        &trans  ,  &none &none   X_MSC_D &none   &none    ,   &none   X_MKP_L  X_MKP_M  X_MKP_R  &none , &trans ,
+                                 &trans, &trans, &trans   ,   &trans, &trans,  &trans
+      )>;
+    };
+
+  };
+}
