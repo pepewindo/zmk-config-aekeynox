@@ -110,6 +110,7 @@
 // #define HT_HOME_ROW_MODS  // (default behavior)
 // #define HT_TWO_THUMB_KEYS
 #define HT_PEPEW_THUMB_KEYS  // (permutation on Thumb keys)
+#define PEPEW_TUCK_THUMBS
 
 // Timing is key! Keep the default value if unsure.
 // This defines how long (in ms) a hold-tap key with the "tap-preferred" flavor

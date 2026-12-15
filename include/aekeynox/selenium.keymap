@@ -178,6 +178,10 @@
 #elif !defined KB_EXTRA_LAYERS_NONE
   #if defined KB_LAYOUT_AZERTY || defined KB_LAYOUT_AZERTY_BE
     #include "extra_layers/azerty_1dk.dtsi"
+    // Experimental MirrorFn + Mouse layers
+    #if defined PEPEW_TUCK_THUMBS
+      #include "extra_layers/pepew.dtsi"
+    #endif
   #elif defined KB_LAYOUT_BEPO
     #include "extra_layers/bepolar.dtsi"
   #elif defined KB_LAYOUT_QWERTZ_CZ
