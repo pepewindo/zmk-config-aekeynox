@@ -14,14 +14,16 @@
   #include "settings.h"   // user settings
 #endif
 
+
+#include "defaults.h"     // default options and safeguards
+#include "aliases.h"      // defines symbols and actions
+#include "bindings.h"     // default SELENIUM_KEYMAP_BINDINGS macro
+
 // Experimental MirrorFn + Mouse layers
 #if defined PEPEW_TUCK_THUMBS
   #include "extra_layers/pepew.dtsi"
 #endif
 
-#include "defaults.h"     // default options and safeguards
-#include "aliases.h"      // defines symbols and actions
-#include "bindings.h"     // default SELENIUM_KEYMAP_BINDINGS macro
 #include "mappings.dtsi"  // key mapping helpers and macros
 #include "hold_taps.dtsi" // defines thumb keys and homerow mods
 #include "outer_keys.h"   // defines outer keys on the 6th columns
