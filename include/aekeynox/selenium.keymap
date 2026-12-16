@@ -166,6 +166,20 @@
                                  &trans, &trans, &trans   ,   &trans, &trans,  &trans
       )>;
     };
+
+    // 9. Mirror/Fn layer -- Fn layer on right hand pretty similar to NumPad
+    //                    -- Mirror layer : right hand mirrored on left hand
+    //                    -- beware : may be OS-layout and emulation specific
+    mirror_fn_media_layer: mirror_fn_media_layer {
+      display-name = "Mirror";
+      bindings = <SELENIUM_KEYMAP_BINDINGS(
+        &trans  ,  &kp Y  &apos  &kp D  &kp SEMI &kp J ,   &none    &kp F7   &kp F8  &kp F9  &kp F10 , &trans ,
+        &trans  ,  &kp Y  &kp I  &kp T  &kp R    &kp L ,   &none    &kp F4   &kp F5  &kp F6  &kp F11 , &trans ,
+        K_ODKS  ,  &kp K  &comma &kp G  &kp H    &dot  ,   &none    &kp F1   &kp F2  &kp F2  &kp F12 , &trans ,
+                           &trans ,  &trans , &trans   ,   &trans , &trans , &trans
+      )>;
+    };
+
   };
 };
 
