@@ -1,5 +1,5 @@
-#define MIRROR_FN_MEDIA_LAYER (EXTRA_LAYERS_START_INDEX + 2)
-#define MOUSE_LAYER           (EXTRA_LAYERS_START_INDEX + 3)
+#define MOUSE_LAYER           (EXTRA_LAYERS_START_INDEX + 2)
+// #define MIRROR_FN_MEDIA_LAYER (EXTRA_LAYERS_START_INDEX + 3)
 
 
 /******************************************************************************
@@ -10,7 +10,7 @@
   keymap {
     compatible = "zmk,keymap";
 
-    mirror_fn_media {
+/*    mirror_fn_media {
       display-name = "mirror_fn_media";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
         &trans  ,  &kp Y  &apos  &kp D  &kp SEMI &kp J ,   &none    &kp F7   &kp F8  &kp F9  &kp F10 , &trans ,
@@ -19,7 +19,7 @@
                            &trans ,  &trans , &trans   ,   &trans , &trans , &trans
       )>;
     };
-
+*/
     mouse_emulation {
       display-name = "mouse";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
