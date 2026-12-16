@@ -22,10 +22,6 @@
 #include "hold_taps.dtsi" // defines thumb keys and homerow mods
 #include "outer_keys.h"   // defines outer keys on the 6th columns
 
-// Experimental MirrorFn + Mouse layers
-#if defined PEPEW_TUCK_THUMBS
-  #include "extra_layers/pepew.dtsi"
-#endif
 
 /**
  * All keyboard layers are defined by blocks on a 42-key basis, as follows:
@@ -202,4 +198,9 @@
   #elif defined KB_EXTRA_LAYERS_NORDIC
     #include "extra_layers/nordic.dtsi"    // default for DK, NO, SE
   #endif
+#endif
+
+// Experimental MirrorFn + Mouse layers
+#if defined PEPEW_TUCK_THUMBS
+  #include "extra_layers/pepew.dtsi"
 #endif
