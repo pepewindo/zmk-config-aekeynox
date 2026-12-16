@@ -14,6 +14,11 @@
   #include "settings.h"   // user settings
 #endif
 
+// Experimental MirrorFn + Mouse layers
+#if defined PEPEW_TUCK_THUMBS
+  #include "extra_layers/pepew.dtsi"
+#endif
+
 #include "defaults.h"     // default options and safeguards
 #include "aliases.h"      // defines symbols and actions
 #include "bindings.h"     // default SELENIUM_KEYMAP_BINDINGS macro
@@ -178,10 +183,6 @@
 #elif !defined KB_EXTRA_LAYERS_NONE
   #if defined KB_LAYOUT_AZERTY || defined KB_LAYOUT_AZERTY_BE
     #include "extra_layers/azerty_1dk.dtsi"
-    // Experimental MirrorFn + Mouse layers
-    #if defined PEPEW_TUCK_THUMBS
-      #include "extra_layers/pepew.dtsi"
-    #endif
   #elif defined KB_LAYOUT_BEPO
     #include "extra_layers/bepolar.dtsi"
   #elif defined KB_LAYOUT_QWERTZ_CZ
