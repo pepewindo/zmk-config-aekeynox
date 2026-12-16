@@ -1,4 +1,4 @@
-#define MOUSE_LAYER           (EXTRA_LAYERS_START_INDEX + 2)
+// #define MOUSE_LAYER           (EXTRA_LAYERS_START_INDEX + 2)
 // #define MIRROR_FN_MEDIA_LAYER (EXTRA_LAYERS_START_INDEX + 3)
 
 
@@ -20,7 +20,7 @@
       )>;
     };
 */
-    mouse_emulation {
+/*    mouse_emulation {
       display-name = "mouse";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
         &trans  ,  &none &none   X_MSC_U &none   &none    ,   &none   X_MKP_L  X_MMV_U  X_MKP_R  &none , &trans ,
@@ -29,6 +29,6 @@
                                  &trans, &trans, &trans   ,   &trans, &trans,  &trans
       )>;
     };
-
+*/
   };
 };
