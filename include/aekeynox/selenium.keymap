@@ -83,7 +83,7 @@
       display-name = "Symbols";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
         &trans  ,  S_CARET S_LT    S_GT    S_DLLR  S_PRCNT   ,   S_AT    S_AMPS  S_STAR  S_SQT   S_GRAVE  ,  &kp RS(DEL),
-        &trans  ,  S_LBRC  S_LPAR  S_RPAR  S_RBRC  S_EQUAL   ,   S_BSLH  S_PLUS  S_MINUS S_FSLH  S_DQT    ,  &kp K_CALC ,
+        &trans  ,  S_LBRC  S_LPAR  S_RPAR  S_RBRC  S_EQUAL   ,   S_BSLH  S_PLUS  S_MINUS S_FSLH  S_DQT    ,  &kp C_CALC ,
         &trans  ,  S_TILDE S_LBKT  S_RBKT  S_UNDER S_HASH    ,   S_PIPE  S_EXCL  S_SEMI  S_COLON S_QMARK  ,  &trans     ,
                        SYM_NUM_LAYER , &kp ESC , &kp SPACE   ,   &trans ,  &kp ENTER ,  &trans
       )>;
@@ -135,9 +135,9 @@
       display-name = "NumRow";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
         &trans  ,  &kp RS(N1) &kp RS(N2) &kp RS(N3) &kp RS(N4) &kp RS(N5)   ,   &kp LS(N6) &kp LS(N7) &kp LS(N8) &kp LS(N9) &kp LS(N0)  ,  &to NUM_LOCK_LAYER ,
-        &trans  ,  &kp N1     &kp N2     &kp N3     &kp N4     &kp N5       ,   &kp N6     &kp N7     &kp N8     &kp N9     &kp N0      ,  &kp K_CALC ,
+        &trans  ,  &kp N1     &kp N2     &kp N3     &kp N4     &kp N5       ,   &kp N6     &kp N7     &kp N8     &kp N9     &kp N0      ,  &kp C_CALC ,
         &trans  ,  &none      &none      &none      &kp M      S_EQUAL      ,   S_DOT      S_PLUS     S_MINUS    S_COMMA    S_FSLH      ,  &trans ,
-                                      &trans , &kp RS(SPACE) , &trans       ,   &trans , &kp LS(SPACE) , &kp RALT
+                                       &trans, &trans , &kp RS(SPACE)       ,   &kp LS(SPACE) , &kp RALT, &trans
       )>;
     };
 
