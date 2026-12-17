@@ -24,6 +24,8 @@
 #define X_MSC_U &msc SCRL_UP
 #define X_MSC_R &msc SCRL_RIGHT
 
+// added for mouse movements
+#define ZMK_POINTING_DEFAULT_MOVE_VAL 900  // default: 600
 #define X_MMV_L &mmv MOVE_LEFT
 #define X_MMV_D &mmv MOVE_DOWN
 #define X_MMV_U &mmv MOVE_UP

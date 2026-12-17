@@ -149,7 +149,7 @@
   #define RTHUMB_HOME   RTHUMB_HRM
   #define RTHUMB_TUCK   &sym_shift_altgr
 #elif defined HT_PEPEW_THUMB_KEYS
-  #define LTHUMB_TUCK   &MHSC MIRROR_LAYER REACH_TAP
+  #define LTHUMB_TUCK   &MHSC MIRROR_LAYER ESCAPE
   #define LTHUMB_HOME   &shift_caps
   #define LTHUMB_REACH  LTHUMB_HRM
   #define RTHUMB_REACH  &MHLT NUM_ROW_LAYER SPACE

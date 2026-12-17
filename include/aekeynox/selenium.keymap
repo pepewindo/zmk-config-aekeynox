@@ -108,7 +108,7 @@
     nav_num_layer: nav_num_layer {
       display-name = "NavNum";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
-        &trans  ,  &kp ESC  &kp HOME &kp UP   &kp END   &kp PG_UP   ,   S_MINUS  S_N7  S_N8  S_N9  S_FSLH  ,  &to NUM_LOCK_LAYER ,
+        &trans  ,  &kp CAPS &kp HOME &kp UP   &kp END   &kp PG_UP   ,   S_MINUS  S_N7  S_N8  S_N9  S_FSLH  ,  &to NUM_LOCK_LAYER ,
         &trans  ,  &kp TAB  &kp LEFT &kp DOWN &kp RIGHT &kp PG_DN   ,   S_PLUS   S_N4  S_N5  S_N6  S_N0    ,  &trans ,
         &trans  ,  X_UNDO   X_CUT    X_COPY   X_PASTE   X_REDO      ,   S_DOT    S_N1  S_N2  S_N3  S_COMMA ,  &trans ,
               NAV_LTHUMB_TUCK , &sc FN_MEDIA_LAYER DEL , &kp LS(TAB)   ,   &kp DEL , &lt FN_MEDIA_LAYER LS(SPACE) , NAV_RTHUMB_TUCK
@@ -161,8 +161,8 @@
       display-name = "Mouse";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
         &trans  ,  &none &none   X_MSC_U &none   &none    ,   &none   X_MKP_L  X_MMV_U  X_MKP_R  &none , &trans ,
-        &trans  ,  &none X_MSC_L &none   X_MSC_R &none    ,   &none   X_MMV_L  X_MMV_D  X_MMV_R  &none , &trans ,
-        &trans  ,  &none &none   X_MSC_D &none   &none    ,   &none   X_MKP_L  X_MKP_M  X_MKP_R  &none , &trans ,
+        &trans  ,  &none X_MSC_L X_MSC_D X_MSC_R &none    ,   &none   X_MMV_L  X_MMV_D  X_MMV_R  &none , &trans ,
+        &trans  ,  &none &none   &none   &none   &none    ,   &none   X_MKP_L  X_MKP_M  X_MKP_R  &none , &trans ,
                                  &trans, &trans, &trans   ,   &trans, &trans,  &trans
       )>;
     };
