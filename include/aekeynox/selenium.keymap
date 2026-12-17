@@ -162,8 +162,8 @@
       bindings = <SELENIUM_KEYMAP_BINDINGS(
         &trans  ,  &none &none   X_MSC_U &none   &none    ,   &none   X_MKP_L  X_MMV_U  X_MKP_R  &none , &trans ,
         &trans  ,  &none X_MSC_L X_MSC_D X_MSC_R &none    ,   &none   X_MMV_L  X_MMV_D  X_MMV_R  &none , &trans ,
-        &trans  ,  &none &none   &none   &none   &none    ,   &none   X_MKP_L  X_MKP_M  X_MKP_R  &none , &trans ,
-                                &trans, X_MKP_L, &trans   ,   &trans, &trans,  &trans
+        &trans  ,  &none &none   X_MSC_D &none   &none    ,   &none   X_MKP_L  X_MKP_M  X_MKP_R  &none , &trans ,
+                                &trans, X_MKP_L, X_MKP_L  ,   &trans, &trans,  &trans
       )>;
     };
 
