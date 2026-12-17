@@ -108,10 +108,10 @@
     nav_num_layer: nav_num_layer {
       display-name = "NavNum";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
-        &kp PSCRN, &kp CAPS &kp HOME &kp UP   &kp END   &kp PG_UP   ,   S_MINUS  S_N7  S_N8  S_N9  S_FSLH  ,  &to NUM_LOCK_LAYER ,
-        &trans  ,  &kp TAB  &kp LEFT &kp DOWN &kp RIGHT &kp PG_DN   ,   S_PLUS   S_N4  S_N5  S_N6  S_N0    ,  &trans ,
-        &trans  ,  C_PREV   X_CUT    X_COPY   X_PASTE   C_NEXT      ,   S_DOT    S_N1  S_N2  S_N3  S_COMMA ,  &trans ,
-           NAV_LTHUMB_TUCK , &sc FN_MEDIA_LAYER DEL , &kp LS(TAB)   ,   &kp DEL , &lt FN_MEDIA_LAYER LS(SPACE) , NAV_RTHUMB_TUCK
+        &kp PSCRN, &kp CAPS    &kp HOME &kp UP   &kp END   &kp PG_UP   ,   S_MINUS  S_N7  S_N8  S_N9  S_FSLH  ,  &to NUM_LOCK_LAYER ,
+        &trans  ,  &kp TAB     &kp LEFT &kp DOWN &kp RIGHT &kp PG_DN   ,   S_PLUS   S_N4  S_N5  S_N6  S_N0    ,  &trans ,
+        &trans  ,  &kp C_PREV  X_CUT    X_COPY   X_PASTE   &kp C_NEXT  ,   S_DOT    S_N1  S_N2  S_N3  S_COMMA ,  &trans ,
+              NAV_LTHUMB_TUCK , &sc FN_MEDIA_LAYER DEL , &kp LS(TAB)   ,   &kp DEL , &lt FN_MEDIA_LAYER LS(SPACE) , NAV_RTHUMB_TUCK
       )>;
     };
 
