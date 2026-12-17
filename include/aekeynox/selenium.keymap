@@ -134,7 +134,7 @@
     num_row_layer: num_row_layer {
       display-name = "NumRow";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
-        &trans  ,  &kp RS(N1) &kp RS(N2) &kp RS(N3) &kp RS(N4) &kp RS(N5)   ,   &kp LS(N6) &kp LS(N7) &kp LS(N8) &kp LS(N9) &kp LS(N0)  ,  &trans ,
+        &trans  ,  &kp RS(N1) &kp RS(N2) &kp RS(N3) &kp RS(N4) &kp RS(N5)   ,   &kp LS(N6) &kp LS(N7) &kp LS(N8) &kp LS(N9) &kp LS(N0)  ,  &kp K_CALC ,
         &trans  ,  &kp N1     &kp N2     &kp N3     &kp N4     &kp N5       ,   &kp N6     &kp N7     &kp N8     &kp N9     &kp N0      ,  &kp K_CALC ,
         &trans  ,  &none      &none      &none      &kp M      S_EQUAL      ,   S_DOT      S_PLUS     S_MINUS    S_COMMA    S_FSLH      ,  &trans ,
                                       &trans , &kp RS(SPACE) , &trans       ,   &trans , &kp LS(SPACE) , &kp RALT
@@ -173,10 +173,10 @@
     mirror_fn_media_layer: mirror_fn_media_layer {
       display-name = "Mirror";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
-        &trans  ,  &kp Y  &apos  &kp D  &kp SEMI &kp J ,   &none    &kp F7   &kp F8  &kp F9  &kp F10 , &trans ,
-        &trans  ,  &kp U  &kp I  &kp T  &kp R    &kp L ,   &none    &kp F4   &kp F5  &kp F6  &kp F11 , &trans ,
-        &trans  ,  &kp K  &comma &kp G  &kp H    &dot  ,   &none    &kp F1   &kp F2  &kp F2  &kp F12 , &trans ,
-                           &trans ,  &trans , &trans   ,   &trans , &trans , &trans
+        &kp PSCRN, &kp Y  &apos  &kp D  &kp SEMI &kp J ,   &kp C_VOL_UP  &kp F7   &kp F8  &kp F9  &kp F10 , &kp C_BRI_UP ,
+        &trans   , &kp U  &kp I  &kp T  &kp R    &kp L ,   &kp C_MUTE    &kp F4   &kp F5  &kp F6  &kp F11 , &kp C_BRI_DN ,
+        &trans   , &kp K  &comma &kp G  &kp H    &dot  ,   &kp C_VOL_DN  &kp F1   &kp F2  &kp F2  &kp F12 , &trans ,
+                       &trans , &bootloader , &trans   ,   &trans ,  &sys_reset , &studio_unlock
       )>;
     };
 
