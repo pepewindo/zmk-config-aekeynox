@@ -1,5 +1,6 @@
 #define ODK_LAYER        EXTRA_LAYERS_START_INDEX
 #define ODK_SHIFT_LAYER (EXTRA_LAYERS_START_INDEX + 1)
+#define ODK_MIR_LAYER   (EXTRA_LAYERS_START_INDEX + 2)
 
 / {
   behaviors {
@@ -76,7 +77,7 @@
         &trans  ,  C_ACIR  C_CCDL  C_OE     C_OCIR   &trans   ,   &trans  C_MICRO S_UNDER K_DIA   C_UCIR  ,  &trans ,
         &trans  ,  C_AGRV  C_EACU  C_EGRV   C_ECIR   C_NTLD   ,   S_LPAR  S_RPAR  C_ICIR  C_IDIA  C_UGRV  ,  &trans ,
         K_ODKS  ,  C_AE    C_SZ    S_MINUS  C_NDASH  C_MDASH  ,   C_ELLIP C_MDOT  &trans  C_BLLT  &trans  ,  K_ODKS ,
-                              LTHUMB_TUCK,  SK_ODKS, C_APOS   ,   C_APOS, &trans, &trans
+                    &sc ODK_MIR_LAYER ESC,  SK_ODKS, C_APOS   ,   C_APOS, &trans, &trans
       )>;
     };
 
@@ -87,6 +88,16 @@
         &trans  ,  SC_AGRV SC_EACU SC_EGRV SC_ECIR SC_NTLD  ,   S_LPAR  S_RPAR  SC_ICIR SC_IDIA SC_UGRV  ,  &trans ,
         &trans  ,  SC_AE   C_SZ    C_KRAMQ &trans  &trans   ,   &trans  &trans  &trans  &trans  &trans   ,  &trans ,
                                  &trans , &trans , &trans   ,   &trans , &trans , &trans
+      )>;
+    };
+
+    one_dead_key_mir {
+      display-name = "1dkmir";
+      bindings = <SELENIUM_KEYMAP_BINDINGS(
+        &trans  ,  C_UCIR  K_DIA S_UNDER C_MICRO   &trans     ,   &trans  C_MICRO S_UNDER K_DIA   C_UCIR  ,  &trans ,
+        &trans  ,  C_UGRV  C_IDIA  C_ICIR  S_RPAR  S_LPAR     ,   S_LPAR  S_RPAR  C_ICIR  C_IDIA  C_UGRV  ,  &trans ,
+        K_ODKS  ,  &trans C_BLLT  &trans  C_MDOT  C_ELLIP     ,   C_ELLIP C_MDOT  &trans  C_BLLT  &trans  ,  K_ODKS ,
+                              LTHUMB_TUCK,  SK_ODKS, C_APOS   ,   C_APOS, &trans, &trans
       )>;
     };
 
