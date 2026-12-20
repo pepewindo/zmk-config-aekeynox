@@ -122,7 +122,7 @@ include:
     artifact-name: quacken_flex
     snippet: studio-rpc-usb-uart
     # cmake-args: *cmake-args
-    cmake-args: &cmake-args -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_POINTING=y
+    cmake-args: &cmake-args -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_POINTING=y -DCONFIG_SYSTEM_WORKQUEUE_STACK_SIZE=4096
 
   #   # Ferris (STM32F072)
   #   # Note: not enough memory for ZMK Studio
