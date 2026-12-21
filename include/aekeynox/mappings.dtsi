@@ -105,6 +105,20 @@
 / {
   macros {
 
+    alt1xx: alt1xx {
+      compatible = "zmk,behavior-macro-two-param";
+      #binding-cells = <2>;
+      tap-ms = <0>;
+      wait-ms = <0>;
+      bindings
+        = <&macro_press &kp LALT>
+        , <&macro_tap &kp KP_N1>
+        , <&macro_param_1to1 &kp MACRO_PLACEHOLDER>
+        , <&macro_param_2to1 &kp MACRO_PLACEHOLDER>
+        , <&macro_release &kp LALT>
+        ;
+    };
+
     alt01xx: alt01xx {
       compatible = "zmk,behavior-macro-two-param";
       #binding-cells = <2>;
@@ -139,7 +153,8 @@
 #define CP1252_LOWERCASE_A_ACUTE   &alt02xx KP_N2 KP_N5 // á
 #define CP1252_UPPERCASE_A_ACUTE   &alt02xx KP_N0 KP_N1 // Á
 #define CP1252_LOWERCASE_E_ACUTE   &alt02xx KP_N3 KP_N3 // é
-#define CP1252_UPPERCASE_E_ACUTE   &alt02xx KP_N0 KP_N1 // É
+// #define CP1252_UPPERCASE_E_ACUTE   &alt02xx KP_N0 KP_N1 // É
+#define CP1252_UPPERCASE_E_ACUTE   &alt1xx KP_N4 KP_N4 // É
 #define CP1252_LOWERCASE_I_ACUTE   &alt02xx KP_N3 KP_N7 // í
 #define CP1252_UPPERCASE_I_ACUTE   &alt02xx KP_N0 KP_N5 // Í
 #define CP1252_LOWERCASE_O_ACUTE   &alt02xx KP_N4 KP_N3 // ó
@@ -150,7 +165,8 @@
 #define CP1252_UPPERCASE_Y_ACUTE   &alt02xx KP_N1 KP_N8 // Ý
 
 #define CP1252_LOWERCASE_C_CEDILLA &alt02xx KP_N3 KP_N1 // ç
-#define CP1252_UPPERCASE_C_CEDILLA &alt01xx KP_N9 KP_N9 // Ç
+// #define CP1252_UPPERCASE_C_CEDILLA &alt01xx KP_N9 KP_N9 // Ç
+#define CP1252_UPPERCASE_C_CEDILLA &alt1xx KP_N2 KP_N8 // Ç
 
 #define CP1252_LOWERCASE_A_GRAVE   &alt02xx KP_N2 KP_N4 // à
 #define CP1252_UPPERCASE_A_GRAVE   &alt01xx KP_N9 KP_N2 // À
