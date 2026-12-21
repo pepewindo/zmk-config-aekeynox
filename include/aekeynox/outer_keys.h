@@ -13,6 +13,12 @@
   #define RTOP  GRAVE  // dead grave accent
   #define RHOME SQT    // dead accute accent
 
+#elifdef HT_PEPEW_THUMB_KEYS
+  #define LTOP  &to LAYER_OVER_ERGOL
+  #define LHOME &to LAYER_OVER_AZERTY
+  #define RTOP  LC(BACKSPACE)
+  #define RHOME ENTER
+
 // Other QWERTY and QWERTZ variants probably want the following:
 // keep the 6th column on the right, move the 7th column to the left.
 #else

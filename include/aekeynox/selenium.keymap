@@ -66,6 +66,16 @@
       )>;
     };
 
+    base_over_azerty_layer: base_over_azerty_layer {
+      display-name = "Base_over_azerty";
+      bindings = <SELENIUM_KEYMAP_BINDINGS(
+        &kp LTOP   ,  &kp A  &kp C  &kp O  &kp P  &kp Z   ,   &kp J  &kp SEMI &kp D  &apos  &kp Y  ,  &kp RTOP   ,
+        &kp LHOME  ,  &H4 Q  &H3 S  &H2 E  &H1 N  &kp F   ,   &kp L  &H1 R    &H2 T  &H3 I  &H4 U  ,  &kp RHOME  ,
+        &kp LSHIFT ,  &kp W  &kp X  &dash  &kp V  &kp B   ,   &dot   &kp H    &kp G  &comma &kp K  ,  &kp RSHIFT ,
+               LTHUMB_TUCK , LTHUMB_HOME , LTHUMB_REACH   ,   RTHUMB_REACH , RTHUMB_HOME , RTHUMB_TUCK
+      )>;
+    };
+
     // 1. NumLock layer -- a NavNum layer that stays on until deactivated without holding any key
     num_lock_layer: num_lock_layer {
       display-name = "NumLock";
