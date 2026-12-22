@@ -24,6 +24,10 @@
 // Make sure this stays equal to <index_of_last_layer> + 1
 #define EXTRA_LAYERS_START_INDEX 11
 
+#define ODK_LAYER        EXTRA_LAYERS_START_INDEX
+#define ODK_SHIFT_LAYER (EXTRA_LAYERS_START_INDEX + 1)
+#define ODK_MIR_LAYER   (EXTRA_LAYERS_START_INDEX + 2)
+
 
 /**
  * Home Row

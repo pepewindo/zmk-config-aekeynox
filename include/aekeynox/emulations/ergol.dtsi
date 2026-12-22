@@ -1,15 +1,15 @@
-#define ODK_LAYER        EXTRA_LAYERS_START_INDEX
-#define ODK_SHIFT_LAYER (EXTRA_LAYERS_START_INDEX + 1)
-#define ODK_MIR_LAYER   (EXTRA_LAYERS_START_INDEX + 2)
+// #define ODK_LAYER        EXTRA_LAYERS_START_INDEX
+// #define ODK_SHIFT_LAYER (EXTRA_LAYERS_START_INDEX + 1)
+// #define ODK_MIR_LAYER   (EXTRA_LAYERS_START_INDEX + 2
 
-/ {
-  behaviors {
-    THREE_LEVEL_KEY(apos, &EZ_SL(ODK_LAYER), S_EXCL, &EZ_SL(ODK_SHIFT_LAYER)) // ' ! (1dk)
-    TWO_LEVEL_KEY(dash,  S_MINUS, S_QMARK)  // - ?
-    TWO_LEVEL_KEY(dot,   S_DOT,   S_COLON)  // . :
-    TWO_LEVEL_KEY(comma, S_COMMA, S_SEMI)   // , ;
-  };
-};
+// / {
+//   behaviors {
+//     THREE_LEVEL_KEY(apos, &EZ_SL(ODK_LAYER), S_EXCL, &EZ_SL(ODK_SHIFT_LAYER)) // ' ! (1dk)
+//     TWO_LEVEL_KEY(dash,  S_MINUS, S_QMARK)  // - ?
+//     TWO_LEVEL_KEY(dot,   S_DOT,   S_COLON)  // . :
+//     TWO_LEVEL_KEY(comma, S_COMMA, S_SEMI)   // , ;
+//   };
+// };
 
 #define  K_ODKS    &mo ODK_SHIFT_LAYER  // Shift key in the 1dk layer
 #define SK_ODKS &EZ_SL(ODK_SHIFT_LAYER) // Shift key in the 1dk layer (sticky)
